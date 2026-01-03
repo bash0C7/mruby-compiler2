@@ -38,3 +38,10 @@ mrc_init_presym(pm_constant_pool_t *pool)
 #endif
   }
 }
+
+void
+mrc_reset_presym(void)
+{
+  // Reset static offset to prevent symbol table memory accumulation
+  offset = 0;
+}

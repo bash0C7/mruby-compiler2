@@ -18,6 +18,7 @@ enum mrc_opsym {
 #define MRC_SYM_2(name)   mrc_sym_offset(MRC_SYM_2__##name)
 
 void mrc_init_presym(pm_constant_pool_t *pool);
+void mrc_reset_presym(void);
 mrc_sym mrc_sym_offset(mrc_sym sym);
 
 MRC_END_DECL
